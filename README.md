@@ -125,3 +125,11 @@ python -X utf8 tests/check_float_result.py
 
 - 遵循 [MIT License](LICENSE) 开源协议。
 - 欢迎提交 Issue 或 Pull Request，共同打造更纯净好用的开源 AI 网页翻译工具。
+
+---
+
+## 支持作者
+
+如果这个项目对你有帮助，欢迎通过爱发电支持作者（浅浅_放手）：
+
+- 爱发电主页：https://ifdian.net/a/qianqiandev
